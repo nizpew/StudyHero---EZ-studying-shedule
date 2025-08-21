@@ -7,6 +7,28 @@
 - **Revisões Programadas**: As revisões são agendadas automaticamente com base em blocos de estudo concluídos, utilizando um sistema de offsets para determinar quando cada revisão deve ocorrer.
 - **Histórico de Estudos**: O aplicativo mantém um registro do que foi estudado e das revisões realizadas, permitindo que os usuários visualizem seu progresso ao longo do tempo.
 - **Interatividade**: O usuário é questionado se completou o bloco de estudo atual, promovendo um engajamento ativo no processo de aprendizado.
+------
+- ## Screenshots
+
+
+
+
+
+<img width="737" height="166" alt="image" src="https://github.com/user-attachments/assets/99acd2c1-30d1-46d3-a97e-c31f4e09f0ee" />
+
+
+------
+
+
+<img width="884" height="658" alt="image" src="https://github.com/user-attachments/assets/66441ca6-73b6-409b-b9fb-8492056f9d25" />
+
+
+
+
+------
+
+Armazena num json externo 
+<img width="239" height="52" alt="image" src="https://github.com/user-attachments/assets/9aa9923a-cac2-4b0b-8e4e-2bf45c8537da" />
 
 ---
 
